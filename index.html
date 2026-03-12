@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="A clean and minimal HTML, CSS, and JavaScript project" />
+    <meta name="keywords" content="html, css, javascript, boilerplate" />
+    <meta name="author" content="" />
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="b - HTML, CSS, JS Boilerplate" />
+    <meta property="og:description" content="A clean and minimal HTML, CSS, and JavaScript project" />
+    
+    <title>b - HTML, CSS, JS Boilerplate</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="src/css/reset.css" />
+    <link rel="stylesheet" href="src/css/variables.css" />
+    <link rel="stylesheet" href="src/css/main.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav container">
+        <div class="nav__brand">
+          <h1>b</h1>
+        </div>
+        <ul class="nav__menu">
+          <li><a href="#home" class="nav__link">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#features" class="nav__link">Features</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <button class="nav__toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="container">
+          <div class="hero__content">
+            <h2 class="hero__title">Welcome to b</h2>
+            <p class="hero__subtitle">
+              A clean and minimal HTML, CSS, and JavaScript project boilerplate
+            </p>
+            <div class="hero__actions">
+              <button class="btn btn--primary">Get Started</button>
+              <button class="btn btn--secondary">Learn More</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section id="features" class="features">
+        <div class="container">
+          <h2 class="section__title">Features</h2>
+          <div class="features__grid">
+            <div class="feature-card">
+              <div class="feature-card__icon">📦</div>
+              <h3 class="feature-card__title">Clean Structure</h3>
+              <p class="feature-card__description">
+                Well-organized project structure following best practices
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-card__icon">🎨</div>
+              <h3 class="feature-card__title">Modern CSS</h3>
+              <p class="feature-card__description">
+                Custom properties and modern CSS features
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-card__icon">⚡</div>
+              <h3 class="feature-card__title">Vanilla JS</h3>
+              <p class="feature-card__description">
+                Pure JavaScript with ES6+ features
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-card__icon">✨</div>
+              <h3 class="feature-card__title">Code Quality</h3>
+              <p class="feature-card__description">
+                Linting and formatting tools included
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about">
+        <div class="container">
+          <h2 class="section__title">About</h2>
+          <div class="about__content">
+            <p>
+              This is a production-ready boilerplate for building web applications
+              with vanilla HTML, CSS, and JavaScript. It provides a solid foundation
+              for your projects with modern tooling and best practices.
+            </p>
+            <p>
+              No frameworks, no dependencies overhead - just clean, efficient code
+              that you can understand and customize to your needs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact">
+        <div class="container">
+          <h2 class="section__title">Get In Touch</h2>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name" class="form-label">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="Your name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="your@email.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-textarea"
+                placeholder="Your message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__text">
+          &copy; 2024 b. Built with HTML, CSS, and JavaScript.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="src/js/utils.js"></script>
+    <script src="src/js/app.js"></script>
+  </body>
+</html>
